@@ -1,0 +1,1 @@
+Go checkout the ProffieOS wiki instead: https://github.com/profezzorn/ProffieOS/wiki
